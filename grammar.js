@@ -13,7 +13,7 @@
 // @ts-check
 
 module.exports = grammar({
-  name: 'po',
+  name: 'po_orchard',
 
   rules: {
     source_file: $ => repeat(
