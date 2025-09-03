@@ -1,22 +1,13 @@
-# tree-sitter-po
+# tree-sitter-po-orchard
 
-[![Build Status](https://github.com/erasin/tree-sitter-po/actions/workflows/ci.yml/badge.svg)](https://github.com/erasin/tree-sitter-po/actions/workflows/ci.yml)
-[![Discord](https://img.shields.io/discord/1063097320771698699?logo=discord)](https://discord.gg/w7nTvsVJhm)
+[![crates][crates]](https://crates.io/crates/tree-sitter-rust-po)
 
 [GNU gettext translation file (PO/POT)](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html)
-grammar for Tree-sitter.
+grammar for Tree-sitter, forked from https://github.com/tree-sitter-grammars/tree-sitter-po
 
-## Development
+Note that unlike upstream, generated files are not checked into git, so you need to run `tree-sitter generate` after cloning this repository.
 
-Install the dependencies:
+Contributions are welcome, so are co-maintainers.
 
-```sh
-npm install
-```
+[crates]: https://img.shields.io/crates/v/tree-sitter-po-orchard?logo=rust
 
-Build and run the tests:
-
-```sh
-npm run build
-npm run test
-```
