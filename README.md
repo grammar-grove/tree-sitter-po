@@ -1,6 +1,6 @@
 # tree-sitter-po-orchard
 
-[![crates][crates]](https://crates.io/crates/tree-sitter-rust-po)
+[![crates][crates]](https://crates.io/crates/tree-sitter-po-orchard)
 
 [GNU gettext translation file (PO/POT)](https://www.gnu.org/software/gettext/manual/html_node/PO-Files.html)
 grammar for Tree-sitter, forked from https://github.com/tree-sitter-grammars/tree-sitter-po
