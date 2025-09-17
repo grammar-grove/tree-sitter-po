@@ -80,7 +80,7 @@ module.exports = grammar({
     translator_comment: $ => seq('#.', optional($.text)),
     extracted_comment: $ => seq(
       '#|',
-      optional(choice('msgid', 'msgid_plural')),
+      optional(field('type', choice('msgid', 'msgid_plural', 'msgctxt'))),
       $.string,
     ),
     reference: $ => seq('#:', optional($.text)),
