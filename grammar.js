@@ -84,7 +84,13 @@ module.exports = grammar({
       $.string,
     ),
     reference: $ => seq('#:', optional($.text)),
-    flag: $ => seq('#,', optional($.text)),
+    flag: $ => seq(
+      choice(
+        '#,', // Canonical syntax
+        '#='  // Future syntax mandated by https://www.gnu.org/software/gettext/manual/html_node/PO-File-Format-Evolution.html
+        ),
+      optional($.text)
+    ),
     previous_untranslated_string: $ => seq(
       choice('#~', '#~|'),
       optional(choice(
