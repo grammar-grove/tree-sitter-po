@@ -1,7 +1,7 @@
 cmake_minimum_required(VERSION 3.13)
 
 project(tree-sitter-po-orchard
-        VERSION "0.1.0"
+        VERSION "0.2.0"
         DESCRIPTION "Parser for gettext .po files"
         HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-siter-po-orchard"
         LANGUAGES C)
