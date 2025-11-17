@@ -3,7 +3,7 @@ cmake_minimum_required(VERSION 3.13)
 project(tree-sitter-po-orchard
         VERSION "0.2.1"
         DESCRIPTION "Parser for gettext .po files"
-        HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-siter-po-orchard"
+        HOMEPAGE_URL "https://codeberg.org/grammar-orchard/tree-sitter-po-orchard"
         LANGUAGES C)
 
 option(BUILD_SHARED_LIBS "Build using shared libraries" ON)

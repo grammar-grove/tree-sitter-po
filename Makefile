@@ -1,5 +1,5 @@
 LANGUAGE_NAME := tree-sitter-po-orchard
-HOMEPAGE_URL := https://codeberg.org/grammar-orchard/tree-siter-po-orchard
+HOMEPAGE_URL := https://codeberg.org/grammar-orchard/tree-sitter-po-orchard
 VERSION := 0.2.1
 
 # repository

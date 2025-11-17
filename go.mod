@@ -1,4 +1,4 @@
-module codeberg.org/grammar-orchard/tree-siter-po-orchard
+module codeberg.org/grammar-orchard/tree-sitter-po-orchard
 
 go 1.22
 
