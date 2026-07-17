@@ -25,7 +25,8 @@
       }
     ],
     "links": {
-      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-po-orchard"
+      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-po-orchard",
+      "upstream": "https://github.com/tree-sitter-grammars/tree-sitter-po"
     }
   },
   "bindings": {
