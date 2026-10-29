@@ -13,6 +13,7 @@ You can obtain this parser in various formats:
 * as a Rust crate: `cargo add tree-sitter-po-orchard`
 * as a Python package: `pip install tree-sitter-po-orchard`
 * as an NPM package: `npm install tree-sitter-po-orchard`
+* As a Git repository with check-in generated files, via the [GitHub mirror](https://github.com/grammar-orchard/tree-sitter-po-orchard)
 
 ### Contributing
 
