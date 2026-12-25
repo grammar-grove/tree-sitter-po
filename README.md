@@ -17,6 +17,16 @@ This grammar is consumed by [tree-sitter-language-pack](https://github.com/xberg
 pins it by commit. Versions are GitHub tags and releases; it is not published to any package registry. To release, raise
 `metadata.version` in `tree-sitter.json`: CI tags it once the checks pass on `main`.
 
+## Limitations
+
+- Comment node names do not follow the GNU manual: `#.` (extracted) is `translator_comment`, `#|` (previous string) is
+  `extracted_comment`, and a `# ` translator comment is a `comment` holding only `text`. Renaming them would break
+  existing queries.
+- Obsolete `#~` entries are comments, one per line, not messages. A `#~` with nothing after it therefore takes the next
+  line's keyword and string with it, and a comment nested in an obsolete entry (`#~ #, fuzzy`) is an error. Telling
+  these apart needs line-aware tokens, which would change how obsolete entries parse today. Gettext's tools write
+  neither form.
+
 ## Develop
 
 Install [mise](https://mise.jdx.dev) and a C compiler, then:
