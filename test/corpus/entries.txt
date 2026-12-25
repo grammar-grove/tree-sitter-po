@@ -2,13 +2,13 @@
 Entry with comments
 ================================================================================
 
-#: libraries/navigation/Nodes/Node_Database_Container.class.php:31
+#: src/shelf.c:31
 #, fuzzy
-#| msgctxt "Create new procedure"
-#| msgid "New"
-msgctxt "Create new database"
-msgid "New"
-msgstr "새로운"
+#| msgctxt "old shelf menu"
+#| msgid "Add"
+msgctxt "shelf menu"
+msgid "Add"
+msgstr "추가"
 
 --------------------------------------------------------------------------------
 
@@ -42,13 +42,13 @@ msgstr "새로운"
 New syntax for flags
 ================================================================================
 
-#: libraries/navigation/Nodes/Node_Database_Container.class.php:31
+#: src/shelf.c:31
 #= fuzzy
-#| msgctxt "Create new procedure"
-#| msgid "New"
-msgctxt "Create new database"
-msgid "New"
-msgstr "새로운"
+#| msgctxt "old shelf menu"
+#| msgid "Add"
+msgctxt "shelf menu"
+msgid "Add"
+msgstr "추가"
 
 --------------------------------------------------------------------------------
 
@@ -77,3 +77,121 @@ msgstr "새로운"
     (msgstr
       (string
         (string_fragment)))))
+
+================================================================================
+Context split over several lines
+================================================================================
+
+msgctxt ""
+"shelf "
+"menu"
+msgid "Add"
+msgstr "Ajouter"
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (message
+    (msgctxt
+      (string)
+      (string
+        (string_fragment))
+      (string
+        (string_fragment)))
+    (msgid
+      (string
+        (string_fragment)))
+    (msgstr
+      (string
+        (string_fragment)))))
+
+================================================================================
+Domain directive
+================================================================================
+
+domain "shelf"
+msgid "Add"
+msgstr "Ajouter"
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (domain
+    (string
+      (string_fragment)))
+  (message
+    (msgid
+      (string
+        (string_fragment)))
+    (msgstr
+      (string
+        (string_fragment)))))
+
+================================================================================
+Comments without text
+================================================================================
+
+#
+#.
+#:
+#,
+msgid "Add"
+msgstr "Ajouter"
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (comment
+    (text))
+  (comment
+    (translator_comment
+      (text)))
+  (comment
+    (reference
+      (text)))
+  (comment
+    (flag
+      (text)))
+  (message
+    (msgid
+      (string
+        (string_fragment)))
+    (msgstr
+      (string
+        (string_fragment)))))
+
+================================================================================
+Obsolete entry with a continuation line
+================================================================================
+
+#~ msgid "Add"
+#~ msgstr ""
+#~ "Ajouter"
+
+--------------------------------------------------------------------------------
+
+(source_file
+  (comment
+    (previous_untranslated_string
+      (string
+        (string_fragment))))
+  (comment
+    (previous_untranslated_string
+      (string)))
+  (comment
+    (previous_untranslated_string
+      (string
+        (string_fragment)))))
+
+================================================================================
+A string cannot span lines
+:error
+================================================================================
+
+msgid "Add"
+msgstr "Ajou
+ter"
+
+--------------------------------------------------------------------------------
+
+(source_file)

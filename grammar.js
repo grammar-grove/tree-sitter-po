@@ -13,13 +13,14 @@
 // @ts-check
 
 export default grammar({
-  name: 'po_orchard',
+  name: 'po',
 
   rules: {
     source_file: $ => repeat(
       choice(
         $.message,
         $.comment,
+        $.domain,
       ),
     ),
 
@@ -31,7 +32,9 @@ export default grammar({
       optional($.msgstr_plural),
     ),
 
-    msgctxt: $ => seq('msgctxt', $.string),
+    domain: $ => seq('domain', $.string),
+
+    msgctxt: $ => seq('msgctxt', repeat1($.string)),
 
     msgid: $ => seq(
       choice(
@@ -115,7 +118,7 @@ export default grammar({
         '"',
       ),
     ),
-    string_fragment: _ => token.immediate(prec(1, /[^"\\]+/)),
+    string_fragment: _ => token.immediate(prec(1, /[^"\\\n]+/)),
 
     _escape_sequence: $ =>
       choice(

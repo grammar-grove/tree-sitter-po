@@ -1,6 +1,7 @@
 ; Keywords
 
 [
+  "domain"
   "msgctxt"
   "msgid"
   "msgid_plural"
