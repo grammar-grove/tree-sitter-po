@@ -2,21 +2,21 @@
   "$schema": "https://tree-sitter.github.io/tree-sitter/assets/schemas/config.schema.json",
   "grammars": [
     {
-      "name": "po_orchard",
-      "camelcase": "PoOrchard",
-      "title": "po",
+      "name": "po",
+      "camelcase": "Po",
+      "title": "gettext PO",
       "scope": "source.po",
-      "file-types": [
-        "po"
-      ],
-      "injection-regex": "^po_orchard$",
-      "class-name": "TreeSitterPoOrchard"
+      "highlights": "queries/highlights.scm",
+      "injections": "queries/injections.scm",
+      "file-types": ["po", "pot"],
+      "injection-regex": "^po$",
+      "path": "."
     }
   ],
   "metadata": {
-    "version": "0.3.1",
+    "version": "0.1.0",
     "license": "MIT",
-    "description": "Parser for gettext .po files",
+    "description": "gettext PO grammar for tree-sitter",
     "authors": [
       {
         "name": "Erasin Wang",
@@ -25,18 +25,7 @@
       }
     ],
     "links": {
-      "repository": "https://codeberg.org/grammar-orchard/tree-sitter-po-orchard",
-      "upstream": "https://github.com/tree-sitter-grammars/tree-sitter-po",
-      "github_mirror": "https://github.com/grammar-orchard/tree-sitter-po-orchard"
+      "repository": "https://github.com/grammar-grove/tree-sitter-po"
     }
-  },
-  "bindings": {
-    "c": true,
-    "go": true,
-    "node": true,
-    "python": true,
-    "rust": true,
-    "swift": true,
-    "zig": false
   }
 }
